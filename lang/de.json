@@ -1,6 +1,6 @@
 {
   "NIKS_DYNAMIC_ROLL_AREA": {
     "SettingsEnabledName": "Seitenleiste dynamisch ausnehmen",
-    "SettingsEnabledHint": "Sorgt automatisch dafür, dass der 3D-Würfelbereich von Dice So Nice Chatverlauf und Seitenleiste ausspart, und passt ihn bei jeder Bildschirmauflösung und Fenstergröße dynamisch an."
+    "SettingsHint": "Hält die 3D-Würfel von Dice So Nice von Seitenleiste und Chatverlauf fern, ob die Seitenleiste ein- oder ausgeklappt ist, und passt sich jeder Änderung der Fenstergröße an. Ausgeschaltet gilt die eigene Berechnung von Dice So Nice. Ein in Dice So Nice festgelegter eigener Würfelbereich hat immer Vorrang."
   }
 }

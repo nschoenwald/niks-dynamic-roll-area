@@ -1,6 +1,6 @@
 {
   "NIKS_DYNAMIC_ROLL_AREA": {
     "SettingsEnabledName": "Enable Dynamic Sidebar Exclusion",
-    "SettingsEnabledHint": "Automatically ensures that the Dice So Nice 3D rollable area excludes the chat log and sidebar, updating dynamically across all screen resolutions and window sizes."
+    "SettingsHint": "Keeps the Dice So Nice 3D dice clear of the sidebar and chat log, whether the sidebar is expanded or collapsed, and follows every change of window size. When off, Dice So Nice's own calculation is used. A custom rollable area set in Dice So Nice always takes precedence."
   }
 }

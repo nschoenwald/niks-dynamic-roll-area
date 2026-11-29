@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.3.1] - 2026-11-29
+### Fixed
+- A custom rollable area set in Dice So Nice is respected again. Before, the module replaced it, so dice could roll outside the visible area.
+- Resizing the window no longer briefly throws dice at the wrong size or position before Dice So Nice has rebuilt its dice area.
+- Collapsing or expanding the sidebar now reliably updates the dice area once the sidebar has finished sliding.
+- If another module shifts the page down from the top, dice no longer roll below the bottom edge.
+
+### Changed
+- The setting now explains what it does, and only shows when Dice So Nice is active.
+- README: Dice So Nice is listed as recommended, not required.
+
 ## [14.3.0] - 2026-11-09
 ### Added
 - **French translation**: The module is now available in French, reviewed by Kameleau. Thank you!
