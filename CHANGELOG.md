@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.3.2] - 2026-11-30
+### Changed
+- **Foundry 14.371**: Verified with Foundry 14.371. Nothing else changes.
+
 ## [14.3.1] - 2026-11-29
 ### Fixed
 - A custom rollable area set in Dice So Nice is respected again. Before, the module replaced it, so dice could roll outside the visible area.
