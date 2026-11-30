@@ -1,5 +1,8 @@
 # Nik's Dynamic Roll Area
 
+[![Latest Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-dynamic-roll-area/latest/module.zip?label=latest%20downloads)](https://github.com/nschoenwald/niks-dynamic-roll-area/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-dynamic-roll-area/module.zip?label=total%20downloads)](https://github.com/nschoenwald/niks-dynamic-roll-area/releases)
+
 A lightweight Foundry VTT module that ensures 3D dice rolled with **Dice So Nice** dynamically exclude the chat log and sidebar area across all screen resolutions, window sizes, and sidebar states.
 
 ---
