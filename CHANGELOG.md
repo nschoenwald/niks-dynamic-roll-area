@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.3.3] - 2026-12-06
+### Changed
+- **French translation**: The setting description is in French again, reviewed by Kameleau. Thank you!
+
 ## [14.3.2] - 2026-11-30
 ### Changed
 - **Foundry 14.371**: Verified with Foundry 14.371. Nothing else changes.
