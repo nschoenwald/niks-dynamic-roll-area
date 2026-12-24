@@ -2,9 +2,9 @@
   "id": "niks-dynamic-roll-area",
   "title": "Nik's Dynamic Roll Area",
   "description": "Ensures the Dice So Nice 3D rollable area dynamically excludes the chat log / sidebar across all resolutions and window sizes.",
-  "version": "14.3.3",
+  "version": "14.4.0",
   "compatibility": {
-    "minimum": "13",
+    "minimum": "14.371",
     "verified": "14.371",
     "maximum": "14"
   },

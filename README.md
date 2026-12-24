@@ -11,7 +11,7 @@ A lightweight Foundry VTT module that ensures 3D dice rolled with **Dice So Nice
 
 | | Minimum | Verified |
 |---|---|---|
-| **Foundry VTT** | V13 | V14 |
+| **Foundry VTT** | 14.371 | 14.371 |
 
 This module is **system-agnostic** — it works with any game system.
 
@@ -21,11 +21,11 @@ This module is **system-agnostic** — it works with any game system.
 
 ## Features
 
-- **Dynamic Exclusion**: 3D dice stay clear of the right-hand sidebar and chat log. With the sidebar collapsed, the space of the chat notifications stays free.
+- **Dynamic Exclusion**: 3D dice stay clear of the right-hand sidebar and chat log. With the sidebar collapsed, the chat notifications stay free while they are shown; otherwise dice can roll up to the sidebar tabs.
+- **Follows Your Interface**: Accounts for Foundry's interface scale, the chat notification settings, a popped-out chat and a camera dock on the right-hand side.
 - **Resize Aware**: Follows window resizing, display scale changes and sidebar collapse/expand. After a window resize, Dice So Nice rebuilds its dice area and the new size is picked up then.
 - **Respects Your Rollable Area**: If you set a custom rollable area in Dice So Nice, it always takes precedence.
 - **Page Offset Aware**: If another module shifts the page down from the top, the dice area accounts for it.
-- **Foundry V13 & V14 Compatible**.
 - **Client Setting**: Per-client setting in Module Settings to turn the exclusion on or off. When off, Dice So Nice's own calculation is used. The setting only shows when Dice So Nice is active.
 
 ---

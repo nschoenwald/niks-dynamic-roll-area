@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.4.0] - 2026-12-24
+### Fixed
+- **Interface scale**: The dice area now follows Foundry's interface scale. Before, dice could roll under an enlarged sidebar, and a reduced one wasted table space.
+- **Chat notifications**: With the sidebar collapsed, dice no longer roll over the edge of the chat notifications.
+- **Camera dock**: With the camera dock on the right-hand side, dice stay clear of both the dock and the sidebar.
+
+### Changed
+- **More room for dice**: With the sidebar collapsed and no chat notifications showing, dice can use the space up to the sidebar tabs.
+- The dice area updates right away when you change the interface scale or chat notification settings, pop out the chat, or move the camera dock.
+- The dice area is correct from the first roll after loading.
+- **Foundry 14.371 or newer** is now required. Foundry V13 is no longer supported.
+
 ## [14.3.3] - 2026-12-06
 ### Changed
 - **French translation**: The setting description is in French again, reviewed by Kameleau. Thank you!
