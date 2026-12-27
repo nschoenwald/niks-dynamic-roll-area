@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.4.1] - 2026-12-27
+### Fixed
+- **Dice So Nice 7**: Dice stay on the new Dice Board. Before, the module replaced the board's edges with the whole screen, so dice could roll off it. This also affected custom rollable areas, which Dice So Nice 7 turns into boards.
+
 ## [14.4.0] - 2026-12-24
 ### Fixed
 - **Interface scale**: The dice area now follows Foundry's interface scale. Before, dice could roll under an enlarged sidebar, and a reduced one wasted table space.

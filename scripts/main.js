@@ -57,8 +57,19 @@ function getBodyTop() {
 /* -------------------------------------------- */
 
 /**
+ * Whether the dice roll in an area the player chose: a Dice Board (Dice So Nice 7) or a custom rollable area (6.4).
+ * @param {object} dice3d - The Dice3D instance
+ * @param {object} [rollingArea] - What Dice So Nice 6.4 passes to _computeDimensions
+ * @returns {boolean}
+ */
+function hasOwnArea(dice3d, rollingArea) {
+    // Dice So Nice 7 keeps the area on the instance, and passes the size of the canvas instead of an area.
+    return dice3d.rollArea ? !!dice3d.rollArea.rect : !!rollingArea;
+}
+
+/**
  * Patches Dice3D#_computeDimensions so the play area leaves out the sidebar and the body offset.
- * A custom rollable area configured in Dice So Nice always takes precedence.
+ * A Dice Board or custom rollable area configured in Dice So Nice always takes precedence.
  * @param {object} dice3d - The Dice3D instance
  */
 function patchDice3D(dice3d) {
@@ -70,13 +81,13 @@ function patchDice3D(dice3d) {
     }
     patched.add(dice3d);
 
-    dice3d._computeDimensions = function(rollingArea, ...args) {
-        if (rollingArea || !game.settings.get(MODULE_ID, "enabled")) return original.call(this, rollingArea, ...args);
-        return {
-            width: window.innerWidth,
-            height: window.innerHeight - 1 - getBodyTop(),
-            margin: { top: 0, bottom: 0, left: 0, right: getRightMargin() }
-        };
+    dice3d._computeDimensions = function(...args) {
+        const dimensions = original.apply(this, args);
+        if (hasOwnArea(this, args[0]) || !game.settings.get(MODULE_ID, "enabled")) return dimensions;
+        // A size that was passed in is the one of the current canvas, which already leaves out the body offset.
+        if (!args[0]) dimensions.height -= getBodyTop();
+        dimensions.margin.right = getRightMargin();
+        return dimensions;
     };
 }
 
@@ -91,6 +102,8 @@ async function updatePlayArea() {
         // Stays null when the player has turned the 3D dice off: the box never initializes then.
         await dice3d.box?.ready;
         if (!dice3d.box?.initialized) return;
+        // The sidebar doesn't matter to a Dice Board.
+        if (hasOwnArea(dice3d)) return;
         // After a window resize, the canvas keeps its old size until Dice So Nice rebuilds it with fresh boundaries.
         // Applying the new window size to the old canvas would misplace the dice.
         // Read from the style: Dice So Nice hides the canvas between rolls, so its measured width can be 0.
